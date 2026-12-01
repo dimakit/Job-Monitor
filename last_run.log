@@ -1,9 +1,10 @@
-Run at: 2026-11-30T04:48:17.224378Z
+Run at: 2026-12-01T00:03:12.742291Z
 Companies checked: 72
-New findings: 0
-Errors: 2
+New findings: 10
+Errors: 3
 SMTP env vars present: True
-Email sent: False
+Email sent: True
 Error details:
   - Thinking Machines Lab: FetchError: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/thinkingmachines/jobs?content=false
+  - Cursor: FetchError: HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/cursor
   - Revolut: FetchError: HTTP 403 for https://www.revolut.com/careers/
