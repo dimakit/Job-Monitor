@@ -1,14 +1,12 @@
-Run at: 2026-12-07T04:10:20.341843Z
+Run at: 2026-12-08T01:22:27.627769Z
 Companies checked: 72
-New findings: 0
-Errors: 7
+New findings: 4
+Errors: 5
 SMTP env vars present: True
-Email sent: False
+Email sent: True
 Error details:
   - xAI: FetchError: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=false
-  - Spotify: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
   - Mastercard: FetchError: HTTP 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
-  - Palo Alto Networks: FetchError: HTTP 429 for https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/panwexternalcareers/jobs
   - Thinking Machines Lab: FetchError: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/thinkingmachines/jobs?content=false
   - Cursor: FetchError: HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/cursor
   - Revolut: FetchError: HTTP 403 for https://www.revolut.com/careers/
