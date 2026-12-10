@@ -1,13 +1,12 @@
-Run at: 2026-12-09T07:36:16.029182Z
+Run at: 2026-12-10T01:24:16.915470Z
 Companies checked: 72
-New findings: 3
-Errors: 7
+New findings: 8
+Errors: 6
 SMTP env vars present: True
 Email sent: True
 Error details:
   - xAI: FetchError: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=false
   - Mastercard: FetchError: HTTP 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
-  - JPMorgan: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
   - Palo Alto Networks: FetchError: HTTP 429 for https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/panwexternalcareers/jobs
   - Thinking Machines Lab: FetchError: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/thinkingmachines/jobs?content=false
   - Cursor: FetchError: HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/cursor
