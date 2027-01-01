@@ -1,11 +1,12 @@
-Run at: 2027-01-01T04:24:11.603026Z
+Run at: 2027-01-01T19:36:45.017074Z
 Companies checked: 72
 New findings: 0
-Errors: 6
+Errors: 7
 SMTP env vars present: True
 Email sent: False
 Error details:
   - xAI: FetchError: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=false
+  - Kalshi: FetchError: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/kalshi/jobs?content=false
   - Mastercard: FetchError: HTTP 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
   - Palo Alto Networks: FetchError: HTTP 429 for https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/panwexternalcareers/jobs
   - Thinking Machines Lab: FetchError: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/thinkingmachines/jobs?content=false
